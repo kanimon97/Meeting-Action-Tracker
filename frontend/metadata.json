@@ -1,0 +1,5 @@
+{
+  "name": "Meeting Action Tracker",
+  "description": "An MVP web application that uses the Gemini API to extract structured action items and task owners from meeting transcripts. Users can upload a text file and view the results in a clean table, with options to download the data as JSON or CSV.",
+  "requestFramePermissions": []
+}
